@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СБОРКИ ОТ RAYZI COMPANY</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1f1c2c, #928dab);
+            font-family: Arial, sans-serif;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            font-weight: 600;
+            margin: 30px 0 20px;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        a.card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            backdrop-filter: blur(6px);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        a.card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.7);
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .card .info {
+            padding: 15px;
+            text-align: center;
+        }
+        .card .info h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 500;
+        }
+        .card .info p {
+            margin: 8px 0 0;
+            font-size: 14px;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>СБОРКИ ОТ RAYZI COMPANY</h1>
+    <div class="container">
+        <!-- Карточка 1 -->
+        <a href="collection-benzin.html" class="card">
+            <div class="info">
+                <h3>Сборка BENZIN PUBERTY</h3>
+                <p>50р</p>
+            </div>
+        </a>
+
+        <!-- Карточка 2 -->
+        <a href="collection-bunny.html" class="card">
+            <div class="info">
+                <h3>Сборка BUGS BUNNY</h3>
+                <p>200р</p>
+            </div>
+        </a>
+
+        <!-- Карточка 3 -->
+        <a href="collection-200plus.html" class="card">
+            <div class="info">
+                <h3>Сборка 200+ FPS</h3>
+                <p>100р</p>
+            </div>
+        </a>
+
+        <!-- Карточка 4 -->
+        <a href="collection-benzinlove.html" class="card">
+            <div class="info">
+                <h3>Сборка BENZIN LOVE YOU</h3>
+                <p>100р</p>
+            </div>
+        </a>
+    </div>
+</body>
+</html>
